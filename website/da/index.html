@@ -11,11 +11,11 @@
   <meta property="og:title" content="WhisperFrame — AI-videotransskription &amp; frame-udtrækning" />
   <meta property="og:description" content="AI-drevet videotransskription med Whisper og intelligent frame-udtrækning. Gratis og open source." />
   <meta property="og:url" content="https://whisperframe.cocode.dk/da/" />
-  <meta property="og:image" content="https://cocodedk.github.io/whisperframe/og.png" />
+  <meta property="og:image" content="https://whisperframe.cocode.dk/og.png" />
   <meta property="og:locale" content="da_DK" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://cocodedk.github.io/whisperframe/og.png" />
+  <meta name="twitter:image" content="https://whisperframe.cocode.dk/og.png" />
   <link rel="alternate" hreflang="en" href="https://whisperframe.cocode.dk/" />
   <link rel="alternate" hreflang="fa" href="https://whisperframe.cocode.dk/fa/" />
   <link rel="alternate" hreflang="da" href="https://whisperframe.cocode.dk/da/" />
@@ -31,7 +31,7 @@
     "@type": "SoftwareApplication",
     "name": "WhisperFrame",
     "description": "AI-drevet videotransskriptionsværktøj med OpenAI Whisper og intelligent frame-udtrækning.",
-    "url": "https://cocodedk.github.io/whisperframe/da/",
+    "url": "https://whisperframe.cocode.dk/da/",
     "downloadUrl": "https://github.com/cocodedk/whisperframe/releases/latest/download/whisperframe.zip",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Linux, macOS, Windows",
@@ -65,6 +65,20 @@
   </div>
 
   <main>
+    <section>
+      <h2>Hvad WhisperFrame gør, og hvordan du bruger det</h2>
+      <p>WhisperFrame er et gratis værktøj med åben kildekode til arbejde med video. Du kører det fra en terminal, altså et tekstvindue, hvor du skriver kommandoer. Værktøjet har to dele, og hver del virker for sig.</p>
+      <p><strong>Lav tale om til tekst.</strong> <code>video_transcriber.py</code> bruger OpenAI Whisper, en model til talegenkendelse, til at skrive ned, hvad der bliver sagt i en video. Den gemmer fire filer ved siden af din video: ren tekst (<code>.txt</code>), to undertekstfiler (<code>.srt</code> og <code>.vtt</code>) og en <code>.json</code>-fil med tidsangivelser. Whisper finder selv sproget, eller du kan angive det. Større modeller er mere nøjagtige, men langsommere: tiny, base, small (standard), medium og large.</p>
+      <p><strong>Gem stillbilleder.</strong> <code>video_frame_extractor.py</code> gemmer billeder fra en video i den hastighed, du vælger, som standard ét i sekundet. Billederne lægges i en outputmappe som JPG, PNG, WebP eller andre formater. Tilføj <code>--contact-sheet</code> for også at få ét oversigtsbillede med alle billederne.</p>
+      <p>Sådan kommer du i gang:</p>
+      <ol>
+        <li>Installér Python 3.12 og FFmpeg, et gratis program, der kan læse videofiler. WhisperFrame virker på Linux, macOS og Windows.</li>
+        <li>Hent WhisperFrame, og kør derefter <code>pip install -r requirements.txt</code> i dens mappe.</li>
+        <li>Kør <code>python video_transcriber.py min-video.mp4</code> eller <code>python video_frame_extractor.py min-video.mp4</code>, og skift min-video.mp4 ud med din egen fil. Når kommandoen er færdig, ligger resultaterne i de mapper, som terminalen viser.</li>
+      </ol>
+      <p>Hver kommando tager én videofil. Skal du behandle flere videoer, kører du den én gang for hver.</p>
+    </section>
+
     <section>
       <h2>Funktioner</h2>
       <ul>

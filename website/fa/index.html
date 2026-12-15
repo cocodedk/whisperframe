@@ -11,9 +11,9 @@
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:locale:alternate" content="da_DK" />
   <meta property="og:url" content="https://whisperframe.cocode.dk/fa/" />
-  <meta property="og:image" content="https://cocodedk.github.io/whisperframe/og.png" />
+  <meta property="og:image" content="https://whisperframe.cocode.dk/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://cocodedk.github.io/whisperframe/og.png" />
+  <meta name="twitter:image" content="https://whisperframe.cocode.dk/og.png" />
   <link rel="alternate" hreflang="en" href="https://whisperframe.cocode.dk/" />
   <link rel="alternate" hreflang="fa" href="https://whisperframe.cocode.dk/fa/" />
   <link rel="alternate" hreflang="da" href="https://whisperframe.cocode.dk/da/" />
@@ -29,7 +29,7 @@
     "@type": "SoftwareApplication",
     "name": "WhisperFrame",
     "description": "ابزار رایگان Python برای رونویسی هوشمند ویدیو با OpenAI Whisper و استخراج فریم‌های کلیدی.",
-    "url": "https://cocodedk.github.io/whisperframe/fa/",
+    "url": "https://whisperframe.cocode.dk/fa/",
     "inLanguage": "fa",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "بابک بندپی", "url": "https://cocode.dk" },
@@ -55,6 +55,20 @@
   </div>
 
   <main>
+    <section>
+      <h2>WhisperFrame چه می‌کند و چگونه از آن استفاده کنیم</h2>
+      <p>WhisperFrame ابزاری رایگان و متن‌باز برای کار با ویدیو است. آن را از «ترمینال» اجرا می‌کنید؛ یعنی پنجره‌ای متنی که در آن دستور تایپ می‌کنید. این ابزار دو بخش دارد و هر بخش به‌تنهایی کار می‌کند.</p>
+      <p><strong>تبدیل گفتار به متن.</strong> <code>video_transcriber.py</code> با OpenAI Whisper، که یک مدل تشخیص گفتار است، آنچه را در ویدیو گفته می‌شود می‌نویسد. چهار فایل کنار ویدیوی شما ذخیره می‌شود: متن ساده (<code>.txt</code>)، دو فایل زیرنویس (<code>.srt</code> و <code>.vtt</code>) و یک فایل <code>.json</code> همراه با زمان‌بندی. Whisper زبان را خودش تشخیص می‌دهد، یا می‌توانید زبان را مشخص کنید. مدل‌های بزرگ‌تر دقیق‌ترند اما کندتر: tiny، base، small (پیش‌فرض)، medium و large.</p>
+      <p><strong>ذخیرهٔ تصویرهای ثابت.</strong> <code>video_frame_extractor.py</code> از ویدیو تصویر ذخیره می‌کند، با آهنگی که شما انتخاب می‌کنید و به‌طور پیش‌فرض یک تصویر در هر ثانیه. تصویرها با قالب JPG، PNG، WebP یا قالب‌های دیگر در یک پوشهٔ خروجی قرار می‌گیرند. با افزودن <code>--contact-sheet</code> یک تصویر مروری از همهٔ تصویرها هم می‌گیرید.</p>
+      <p>برای شروع:</p>
+      <ol>
+        <li>Python 3.12 و FFmpeg را نصب کنید؛ FFmpeg برنامه‌ای رایگان است که فایل‌های ویدیو را می‌خواند. WhisperFrame روی لینوکس، macOS و ویندوز کار می‌کند.</li>
+        <li>WhisperFrame را دانلود کنید و در پوشهٔ آن دستور <code>pip install -r requirements.txt</code> را اجرا کنید.</li>
+        <li>دستور <code>python video_transcriber.py my-video.mp4</code> یا <code>python video_frame_extractor.py my-video.mp4</code> را اجرا کنید و <code>my-video.mp4</code> را با فایل خودتان عوض کنید. پس از پایان، نتیجه‌ها در پوشه‌هایی هستند که ترمینال نشان می‌دهد.</li>
+      </ol>
+      <p>هر دستور یک فایل ویدیو می‌گیرد. برای چند ویدیو، آن را برای هر کدام یک بار اجرا کنید.</p>
+    </section>
+
     <section>
       <h2>ویژگی‌ها</h2>
       <ul>

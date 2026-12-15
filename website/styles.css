@@ -13,14 +13,17 @@ cocode-head, cocode-foot { --cocode-max: 900px; --cocode-gutter: 32px; }
 main { max-width: 900px; margin: 0 auto; padding: 0 2rem 4rem; }
 section { margin: 3rem 0; }
 h2 { font-size: 1.5rem; color: var(--accent); margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
-ul { padding-left: 1.5rem; }
+ul, ol { padding-left: 1.5rem; }
 li { margin-bottom: 0.4rem; color: var(--muted); }
 li strong { color: var(--text); }
 pre { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem; overflow-x: auto; margin: 1rem 0; }
-code { font-family: monospace; font-size: 0.9em; }
+code { font-family: monospace; font-size: 0.9em; direction: ltr; unicode-bidi: isolate; }
+section p { margin-bottom: 0.8rem; }
+p code { white-space: nowrap; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 0.6rem 1rem; border: 1px solid var(--border); text-align: left; }
 th { background: var(--surface); color: var(--accent); }
 footer { text-align: center; padding: 2rem; color: var(--muted); border-top: 1px solid var(--border); font-size: 0.9rem; }
 [dir="rtl"] { font-family: 'Vazirmatn', system-ui, sans-serif; text-align: right; }
-[dir="rtl"] ul { padding-right: 1.5rem; padding-left: 0; }
+[dir="rtl"] ul, [dir="rtl"] ol { padding-right: 1.5rem; padding-left: 0; }
+[dir="rtl"] ol { list-style-type: persian; }
