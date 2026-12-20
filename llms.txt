@@ -20,7 +20,7 @@ WhisperFrame uses OpenAI Whisper to transcribe spoken content from videos and ex
 - Language: Python 3.12
 - AI: OpenAI Whisper
 - Dependencies: See requirements.txt
-- License: Apache-2.0
+- License: MITNC-1.0
 
 ## Key Files
 

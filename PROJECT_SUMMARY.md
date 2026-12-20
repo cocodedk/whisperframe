@@ -14,7 +14,7 @@ This document summarizes all the files and configurations that have been created
 ## 📁 Files Created/Updated
 
 ### 🔐 License & Legal
-- **`LICENSE`** - Apache 2.0 license with COCODE.DK copyright
+- **`LICENSE`** - MITNC-1.0 license with COCODE.DK copyright
 - **`SECURITY.md`** - Comprehensive security policy and vulnerability reporting
 
 ### 📚 Documentation
@@ -66,7 +66,7 @@ This document summarizes all the files and configurations that have been created
 ## 📊 GitHub Readiness Checklist
 
 - [x] **Project Name**: WhisperFrame - descriptive and memorable
-- [x] **License**: Apache 2.0 with COCODE.DK copyright
+- [x] **License**: MITNC-1.0 with COCODE.DK copyright
 - [x] **README**: Comprehensive with badges, examples, and clear structure
 - [x] **Documentation**: Contributing, Code of Conduct, Security Policy
 - [x] **Configuration**: Modern Python packaging (pyproject.toml + setup.py)
@@ -83,7 +83,7 @@ This document summarizes all the files and configurations that have been created
 # On GitHub.com
 # Create new repository: cocode-dk/whisperframe
 # Description: AI-Powered Video Processing Toolkit with Whisper transcription and frame extraction
-# License: Apache 2.0
+# License: MITNC-1.0
 # Add topics: video, transcription, whisper, ai, ffmpeg, frame-extraction, speech-to-text
 ```
 
@@ -116,7 +116,7 @@ git push -u origin main
 - **Description**: AI-Powered Video Processing Toolkit
 - **Topics**: video, transcription, whisper, ai, ffmpeg, frame-extraction, speech-to-text
 - **Website**: https://cocode.dk
-- **License**: Apache-2.0
+- **License**: MITNC-1.0
 
 ### Social Media
 - **Twitter**: Share release announcements
