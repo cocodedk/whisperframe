@@ -7,7 +7,7 @@ name = "whisperframe"
 version = "1.0.1"
 description = "AI-Powered Video Processing Toolkit with Whisper transcription and frame extraction"
 readme = "README.md"
-license = {text = "Apache-2.0"}
+license = "LicenseRef-MITNC-1.0"
 authors = [
     {name = "COCODE.DK", email = "info@cocode.dk"}
 ]
